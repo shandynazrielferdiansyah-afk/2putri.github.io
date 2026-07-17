@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV. Dua Putri Bima Bersaudara | Solusi Sparepart & Jasa Terbaik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D90429',
+                        secondary: '#2B2D42',
+                        dark: '#1A1A1A',
+                        light: '#F8F9FA',
+                        accent: '#EF233C',
+                        gold: '#D4AF37',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'premium': '0 10px 40px rgba(217, 4, 41, 0.15)',
+                        'glow': '0 0 20px rgba(217, 4, 41, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto { content-visibility: auto; }
+            .btn-premium {
+                @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:-translate-y-1 hover:shadow-glow;
+            }
+            .card-premium {
+                @apply bg-white rounded-xl p-6 shadow-premium transition-all duration-300 hover:shadow-glow hover:-translate-y-2;
+            }
+            .nav-link {
+                @apply px-4 py-2 rounded-lg font-medium transition-all duration-300 hover:bg-primary/10 hover:text-primary;
+            }
+            .nav-active {
+                @apply bg-primary text-white shadow-md;
+            }
+            .section-title {
+                @apply text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-secondary mb-8 relative inline-block;
+            }
+            .section-title::after {
+                content: '';
+                @apply absolute -bottom-2 left-0 w-1/2 h-1 bg-primary rounded-full;
+            }
+            .menu-tab {
+                @apply px-5 py-3 rounded-lg font-medium transition-all duration-300 border border-transparent;
+            }
+            .menu-tab-active {
+                @apply bg-primary text-white shadow-md border-primary;
+            }
+            .menu-tab-inactive {
+                @apply bg-gray-50 text-gray-700 hover:bg-primary/10 hover:text-primary border-gray-200;
+            }
+            .tab-content {
+                @apply hidden animate-fadeIn;
+            }
+            .tab-content-active {
+                @apply block;
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .animate-fadeIn {
+                animation: fadeIn 0.4s ease-out forwards;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-dark font-sans">
+    <!-- Navbar Premium -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold">DB</div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold text-secondary">CV. Dua Putri Bima Bersaudara</h1>
+                    <p class="text-xs text-gray-500">Melayani dengan Hati, Memberi Solusi Terbaik</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex gap-2">
+                <a href="#beranda" class="nav-link nav-active">Beranda</a>
+                <a href="#produk" class="nav-link">Produk & Layanan</a>
+                <a href="#struktur" class="nav-link">Struktur Organisasi</a>
+                <a href="#kontak" class="nav-link">Hubungi Kami</a>
+                <a href="#cs" class="nav-link bg-primary text-white hover:bg-accent">Layanan CS</a>
+            </nav>
+            <button class="md:hidden text-2xl text-secondary" id="menuToggle">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        <div class="md:hidden hidden bg-white border-t" id="mobileMenu">
+            <div class="container mx-auto px-4 py-3 flex flex-col gap-2">
+                <a href="#beranda" class="nav-link nav-active">Beranda</a>
+                <a href="#produk" class="nav-link">Produk & Layanan</a>
+                <a href="#struktur" class="nav-link">Struktur Organisasi</a>
+                <a href="#kontak" class="nav-link">Hubungi Kami</a>
+                <a href="#cs" class="nav-link bg-primary text-white hover:bg-accent">Layanan CS</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="bg-gradient-to-br from-secondary to-dark text-white py-16 md:py-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-primary rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-accent rounded-full blur-3xl"></div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl">
+                <h2 class="text-[clamp(2rem,5vw,3.5rem)] font-bold mb-4 leading-tight">Solusi Terlengkap Sparepart & Jasa Kendaraan</h2>
+                <p class="text-lg md:text-xl mb-8 text-gray-200">Kualitas Terjamin • Layanan Profesional • Harga Bersaing • Cepat & Tepat</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#produk" class="btn-premium bg-primary text-white hover:bg-accent">Lihat Produk & Layanan</a>
+                    <a href="#kontak" class="btn-premium bg-transparent border-2 border-white text-white hover:bg-white/10">Hubungi Kami</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk & Layanan dengan Tombol Menu Klik -->
+    <section id="produk" class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="section-title">Produk & Layanan Kami</h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Klik tombol di bawah untuk melihat detail lengkap beserta gambar produk yang sesuai</p>
+            </div>
+
+            <!-- Tombol Menu Klik -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button class="menu-tab menu-tab-active" data-tab="oli">
+                    <i class="fa fa-tint mr-2"></i> Oli & Pelumas
+                </button>
+                <button class="menu-tab menu-tab-inactive" data-tab="spmotor">
+                    <i class="fa fa-motorcycle mr-2"></i> Sparepart Motor
+                </button>
+                <button class="menu-tab menu-tab-inactive" data-tab="spmobil">
+                    <i class="fa fa-car mr-2"></i> Sparepart Mobil
+                </button>
+                <button class="menu-tab menu-tab-inactive" data-tab="spalatberat">
+                    <i class="fa fa-truck mr-2"></i> Sparepart Alat Berat
+                </button>
+                <button class="menu-tab menu-tab-inactive" data-tab="mekanik">
+                    <i class="fa fa-wrench mr-2"></i> Jasa Mekanik
+                </button>
+                <button class="menu-tab menu-tab-inactive" data-tab="ekspedisi">
+                    <i class="fa fa-truck mr-2"></i> Jasa Ekspedisi
+                </button>
+                <button class="menu-tab menu-tab-inactive" data-tab="material">
+                    <i class="fa fa-user mr-2"></i> Tukang & Material
+                </button>
+            </div>
+
+            <!-- Isi Konten Sesuai Tombol -->
+            <div class="max-w-5xl mx-auto">
+                <!-- Oli & Pelumas -->
+                <div id="tab-oli" class="tab-content tab-content-active">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-secondary mb-4">Menyediakan Berbagai Jenis Oli & Pelumas</h3>
+                            <p class="text-gray-600 mb-4">Kami menyediakan oli berkualitas tinggi untuk semua jenis kebutuhan kendaraan dan mesin, mulai dari motor, mobil, hingga alat berat. Produk asli terjamin mutunya agar performa mesin tetap awet dan maksimal.</p>
+                            <ul class="space-y-2 text-gray-700 mb-6">
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Oli Mesin Motor & Mobil</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Oli Hidrolik Alat Berat</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Oli Gardan & Transmisi</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Pelumas Serbaguna</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-primary text-white hover:bg-accent flex items-center gap-2">
+                                    <i class="fa fa-shopping-cart"></i> Pesan Produk Sekarang
+                                </a>
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white flex items-center gap-2">
+                                    <i class="fa fa-comments"></i> Konsultasi Pelumas Gratis
+                                </a>
+                            </div>
+                        </div>
+                        <div class="rounded-xl overflow-hidden shadow-premium">
+                            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oli Mesin Berkualitas" class="w-full h-72 object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sparepart Motor -->
+                <div id="tab-spmotor" class="tab-content">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-secondary mb-4">Sparepart Motor (Aftermarket)</h3>
+                            <p class="text-gray-600 mb-4">Tersedia suku cadang lengkap untuk semua merek dan tipe motor dengan kualitas setara original namun harga lebih bersahabat. Pilihan lengkap sesuai kebutuhan perbaikan maupun peningkatan performa.</p>
+                            <ul class="space-y-2 text-gray-700 mb-6">
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Suku Cadang Mesin & Kaki-kaki</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Aksesoris & Body Motor</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Rantai, Kampas Rem & Ban</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Sparepart Kelistrikan</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-primary text-white hover:bg-accent flex items-center gap-2">
+                                    <i class="fa fa-search"></i> Cek Ketersediaan Stok
+                                </a>
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white flex items-center gap-2">
+                                    <i class="fa fa-file-text-o"></i> Minta Brosur Harga
+                                </a>
+                            </div>
+                        </div>
+                        <div class="rounded-xl overflow-hidden shadow-premium">
+                            <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sparepart Motor" class="w-full h-72 object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sparepart Mobil -->
+                <div id="tab-spmobil" class="tab-content">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-secondary mb-4">Sparepart Mobil (Aftermarket)</h3>
+                            <p class="text-gray-600 mb-4">Suku cadang mobil terlengkap dengan berbagai merek terpercaya, cocok untuk kendaraan harian maupun niaga. Kualitas terjamin dan harga kompetitif.</p>
+                            <ul class="space-y-2 text-gray-700 mb-6">
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Suku Cadang Mesin & Kaki-kaki</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Sparepart Rem & Suspensi</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Filter, Lampu & Body</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Sparepart Kelistrikan</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-primary text-white hover:bg-accent flex items-center gap-2">
+                                    <i class="fa fa-tags"></i> Hubungi Sales Mobil
+                                </a>
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white flex items-center gap-2">
+                                    <i class="fa fa-list"></i> Lihat Katalog Sparepart
+                                </a>
+                            </div>
+                        </div>
+                        <div class="rounded-xl overflow-hidden shadow-premium">
+                            <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sparepart Mobil" class="w-full h-72 object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sparepart Alat Berat -->
+                <div id="tab-spalatberat" class="tab-content">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-secondary mb-4">Sparepart Alat Berat (Aftermarket)</h3>
+                            <p class="text-gray-600 mb-4">Menyediakan suku cadang khusus alat berat yang tangguh dan awet untuk mendukung kelancaran proyek Anda. Tersedia untuk berbagai merek alat berat ternama.</p>
+                            <ul class="space-y-2 text-gray-700 mb-6">
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Suku Cadang Mesin & Hidrolik</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Undercarriage & Rantai</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Filter & Saringan Berkualitas</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Sparepart Kelistrikan</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-primary text-white hover:bg-accent flex items-center gap-2">
+                                    <i class="fa fa-cogs"></i> Hubungi Tim Spesialis
+                                </a>
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white flex items-center gap-2">
+                                    <i class="fa fa-handshake-o"></i> Kerja Sama Kontrak Proyek
+                                </a>
+                            </div>
+                        </div>
+                        <div class="rounded-xl overflow-hidden shadow-premium">
+                            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sparepart Alat Berat" class="w-full h-72 object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jasa Mekanik -->
+                <div id="tab-mekanik" class="tab-content">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-secondary mb-4">Jasa Perbaikan & Mekanik</h3>
+                            <p class="text-gray-600 mb-4">Tim mekanik berpengalaman siap melayani perawatan dan perbaikan motor, mobil, hingga alat berat dengan teliti dan profesional.</p>
+                            <ul class="space-y-2 text-gray-700 mb-6">
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Servis Berkala & Perbaikan Mesin</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Perbaikan Kelistrikan & Rem</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Ganti Oli & Sparepart</li>
+                                <li><i class="fa fa-check-circle text-primary mr-2"></i> Pengecekan Keseluruhan Kendaraan</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-primary text-white hover:bg-accent flex items-center gap-2">
+                                    <i class="fa fa-calendar"></i> Jadwalkan Servis Hari Ini
+                                </a>
+                                <a href="https://wa.me/6281346821154" target="_blank" class="btn-premium bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white flex items-center gap-2">
+                                    <i class="fa fa-phone"></i> Panggil Mekanik ke Lokasi
+                                </a>
+                            </div>
+                        </div>
+                        <div class="rounded-xl overflow-hidden shadow-premium">
+                            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Jasa Mekanik" class="w-full h-72 object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jasa Ekspedisi -->
+                <div id="tab-ekspedisi" class="tab-content">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-secondary mb-4">Jasa Pengiriman & Ekspedisi</h3>
+                            <p class="text-gray-600 mb-4">Melayani pengiriman barang aman, cepat, dan terpercaya ke seluruh wilayah dengan jaminan keamanan barang sampai tujuan.</p>
+                            <ul cl
